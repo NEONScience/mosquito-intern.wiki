@@ -11,7 +11,7 @@ Pending discussion week of May 22
 Week 1: Orientation
 - [ ] Set up working environment & data access
 - [ ] Set up weekly mentor meetings
-- [ ] Discuss goals & interests
+- [ ] Discuss [goals & interests](https://github.com/NEONScience/mosquito-intern/wiki/Week-1:-Notes-&-Ideas)
 - [ ] Begin exploratory data analysis
 
 Week 2: Initial exploratory data analysis
