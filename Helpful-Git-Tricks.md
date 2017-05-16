@@ -4,13 +4,12 @@ The official git tutorial page is [here](https://git-scm.com/docs/gittutorial). 
 # Git commands
 ## Moving between directories
 This is important when you want to make a commit.
-* cd 
-follow cd with any directory name to move around (i.e. `cd \mosquito-intern`)
-follow cd with a tilde to go to the root directory (i.e. `cd ~`)
+* follow cd with any directory name to move around (i.e. `cd \mosquito-intern`)
+* follow cd with a tilde to go to the root directory (i.e. `cd ~`)
 
 ## Clone a repo
 This is how you get the repository in the first place.
-`git clone https://github.com/NEONScience/mosquito-intern`
+* `git clone https://github.com/NEONScience/mosquito-intern`
 
 ## Starting a session
 You'll always want to start with a fresh working environment.
