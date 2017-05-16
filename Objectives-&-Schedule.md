@@ -9,7 +9,7 @@ Pending discussion week of May 22
 ***
 ## Schedule (May 22 - August 4, 2017)
 Week 1: Orientation
-- [ ] Set up working environment & data access
+- [ ] Set up working environment & data access ([includes git setup](https://github.com/NEONScience/mosquito-intern/wiki/Helpful-Git-Tricks))
 - [ ] Set up weekly mentor meetings
 - [ ] Discuss [goals & interests](https://github.com/NEONScience/mosquito-intern/wiki/Week-1:-Notes-&-Ideas)
 - [ ] Begin exploratory data analysis
