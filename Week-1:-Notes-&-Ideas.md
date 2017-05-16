@@ -1,0 +1,1 @@
+# Discussion of Goals & Interests for the internship project
