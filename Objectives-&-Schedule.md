@@ -9,7 +9,12 @@ Week 1: Orientation
 - [ ] Set up working environment & data access
 - [ ] Set up weekly mentor meetings
 - [ ] Begin exploratory data analysis
-Week 2: 
-- [ ] 
 
+Week 2: Initial exploratory data analysis
+*Suggestions*
+- [ ] Latitudinal Gradient (Richness, Abundance)
+- [ ] Diversity/Abundance vs. Abiotic variables
+- [ ] Variation of vector species with large/small ranges
+
+Week 3 - 11: TBD following initial conversations
 
