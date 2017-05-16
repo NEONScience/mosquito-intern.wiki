@@ -8,18 +8,46 @@ Pending discussion week of May 22
 
 ***
 ## Schedule (May 22 - August 4, 2017)
-Week 1: Orientation
+### Week 1: Orientation
 - [ ] Set up working environment & data access ([includes git setup](https://github.com/NEONScience/mosquito-intern/wiki/Helpful-Git-Tricks))
 - [ ] Set up weekly mentor meetings
 - [ ] Discuss [goals & interests](https://github.com/NEONScience/mosquito-intern/wiki/Week-1:-Notes-&-Ideas)
-- [ ] Begin exploratory data analysis
+- [ ] Begin reading (lit review) & brainstorming
+- [ ] Begin exploratory data analysis (stretch goal)
 
-Week 2: Initial exploratory data analysis
+### Week 2: Lit Review & Exploratory data analysis
+- [ ] Reading literature 
+- [ ] Exploratory data analysis 
 
 *Suggestions*
 - [ ] Latitudinal Gradient (Richness, Abundance)
 - [ ] Diversity/Abundance vs. Abiotic variables
 - [ ] Variation of vector species with large/small ranges
 
-Week 3 - 11: TBD following initial conversations
+#### Key Date May 31
+- [ ] Working Project Title Due
 
+### Week 3: Data Analysis Cont'd
+
+#### Key Date June 7
+- [ ] Lit Review & Workplan Due
+
+### Week 4 - 11: TBD following initial conversations
+
+#### Key Date June 14
+- [ ] Methods Draft Due
+#### Key Date June 21
+- [ ] Introduction Draft Due
+#### Key Date July 12
+- [ ] Conference Abstract Due
+#### Key Date July 26
+- [ ] Final Figures (esp. for poster) Due
+- [ ] Draft Project Due
+#### Key Date TBD
+- [ ] Oral Presentations
+#### Key Date July 31
+- [ ] Poster due for Printing
+#### Key Date Aug 3
+- [ ] Poster Presentations
+#### Key Date Aug 4
+- [ ] Final Project Due
