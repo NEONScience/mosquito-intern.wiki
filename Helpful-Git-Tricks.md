@@ -17,7 +17,7 @@ You'll always want to start with a fresh working environment.
 * You can pull in anything new from the cloud with `git pull`
 
 ## Updating the repo with your changes
-Ultimately, you will make updates & changes to your repository. You'll want to push those into what is stored on the cloud. To avoid dreaded merge conflicts, simply check what's different in your environment, pull in any differences, stage your commit and push it to the cloud. `git add "*"` will add all your changes from all altered files. Specify the path of each file individually if you don't want to do it all at once. The message in your git commit should be informative. If you want to tag Cody or Katie so that we see your commit and check something out, just tag us in the message using @cflagg (for Cody) or @klevan (for Katie).
+Ultimately, you will make updates & changes to your repository. You'll want to push those into what is stored on the cloud. To avoid dreaded merge conflicts, simply check what's different in your environment, pull in any differences, stage your commit and push it to the cloud. `git add "*"` will add all your changes from all altered files. Specify the path of each file individually if you don't want to do it all at once. The message in your git commit should be informative. If you want to tag Cody or Katie so that we see your commit and check something out, just tag us in the message using **@cflagg** (for Cody) or **@klevan** (for Katie).
 
 Order of your commands
 1. `git status`
