@@ -11,7 +11,7 @@ Pending discussion week of May 22
 ### Week 1: Orientation
 - [x] Set up working environment & data access ([includes git setup](https://github.com/NEONScience/mosquito-intern/wiki/Helpful-Git-Tricks))
 - [x] Set up weekly mentor meetings
-- [ ] Discuss [goals & interests](https://github.com/NEONScience/mosquito-intern/wiki/Week-1:-Notes-&-Ideas)
+- [x] Discuss [goals & interests](https://github.com/NEONScience/mosquito-intern/wiki/Week-1:-Notes-&-Ideas)
 - [ ] Begin reading (lit review) & brainstorming
 - [ ] Begin exploratory data analysis (stretch goal)
 
@@ -20,7 +20,7 @@ Pending discussion week of May 22
 - [ ] Exploratory data analysis 
 
 *Suggestions*
-- [ ] Latitudinal Gradient (Richness, Abundance)
+- [x] Latitudinal Gradient (Richness, Abundance)
 - [ ] Diversity/Abundance vs. Abiotic variables
 - [ ] Variation of vector species with large/small ranges
 
