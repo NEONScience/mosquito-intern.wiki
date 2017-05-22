@@ -2,8 +2,9 @@
 - Latitudinal Gradient (Richness, Abundance)
 
 Charlotte items:
--[] By May 30, plot of abundance and/or diversity by latitude
--[] Read articles on lat. richness gradient
+
+- [] By May 30, plot of abundance and/or diversity by latitude
+- [] Read articles on lat. richness gradient
 
 Action items:
 * Katie will add more references about the phenomena to the [readings](https://github.com/NEONScience/mosquito-intern/wiki/Readings) folder
