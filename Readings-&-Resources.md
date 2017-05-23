@@ -3,6 +3,7 @@ There is a lot of interesting material to draw on to help inspire the direction 
 ## Peer-reviewed publications
 There are some peer-reviewed publications in the [mosquito-intern/readings](https://github.com/NEONScience/mosquito-intern/tree/master/readings) folder.
 * [Campbell et al 2015](http://rstb.royalsocietypublishing.org/content/370/1665/20140135)
+* [Gaston 2007](http://ac.els-cdn.com/S0960982207013851/1-s2.0-S0960982207013851-main.pdf?_tid=bac7b972-3fd8-11e7-890c-00000aacb362&acdnat=1495558753_a58c5d4e1800c717a561e41de4733210) Latitudinal Gradient in Current Biology
 
 ## Interesting new articles
 * [Science Dec. 15, 2016](http://www.sciencemag.org/news/2016/05/yes-zika-will-soon-spread-united-states-it-won-t-be-disaster)
