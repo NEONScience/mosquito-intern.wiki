@@ -7,6 +7,7 @@ Charlotte items:
 - [ ] Read [articles](https://github.com/NEONScience/mosquito-intern/wiki/Readings-&-Resources) on lat. richness gradient
 
 Action items:
-* Katie will add more references about the phenomena to the [readings](https://github.com/NEONScience/mosquito-intern/wiki/Readings-&-Resources) folder
-* Katie will add notes about coding style guide & best practices.
-* Ask IT about VPN access for Charlotte
+
+- [ ] Katie will add more references about the phenomena to the [readings](https://github.com/NEONScience/mosquito-intern/wiki/Readings-&-Resources) folder
+- [x] Katie will add notes about coding style guide & best practices.
+- [ ] Ask IT about VPN access for Charlotte
