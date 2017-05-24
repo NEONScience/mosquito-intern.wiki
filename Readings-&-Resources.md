@@ -5,7 +5,7 @@ There are some peer-reviewed publications in the [mosquito-intern/readings](http
 * [Campbell et al 2015](http://rstb.royalsocietypublishing.org/content/370/1665/20140135)
 * [Gaston 2007](http://ac.els-cdn.com/S0960982207013851/1-s2.0-S0960982207013851-main.pdf?_tid=bac7b972-3fd8-11e7-890c-00000aacb362&acdnat=1495558753_a58c5d4e1800c717a561e41de4733210) Latitudinal Gradient in Current Biology
 * [Mora et al 2013](http://www.soc.hawaii.edu/mora/Publications/Mora%20013.pdf) Latitudinal Gradient in Fish - effects on large vs small range species
-* [Jetz et al 2001](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC33269/)
+* [Jetz et al 2001](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC33269/) Latitudinal Gradient in Birds
 
 ## Interesting new articles
 * [Science Dec. 15, 2016](http://www.sciencemag.org/news/2016/05/yes-zika-will-soon-spread-united-states-it-won-t-be-disaster)
