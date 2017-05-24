@@ -8,7 +8,7 @@ There are some peer-reviewed publications in the [mosquito-intern/readings](http
 * [Jetz et al 2001](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC33269/) Latitudinal Gradient in Birds - theory of  geometric constraints
 
 ## Interesting new articles
-* [Science Dec. 15, 2016](http://www.sciencemag.org/news/2016/05/yes-zika-will-soon-spread-united-states-it-won-t-be-disaster)
+* [Science Dec. 15, 2016](http://www.sciencemag.org/news/2016/05/yes-zika-will-soon-spread-united-states-it-won-t-be-disaster) - Zika & pathogen spread with climate change
 
 ## Coding Resources
 * [Google Style Guide for R](https://google.github.io/styleguide/Rguide.xml)
