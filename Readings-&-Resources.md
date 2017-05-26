@@ -14,3 +14,4 @@ There are some peer-reviewed publications in the [mosquito-intern/readings](http
 
 ## Coding Resources
 * [Google Style Guide for R](https://google.github.io/styleguide/Rguide.xml)
+* [Apply Functions in R](http://petewerner.blogspot.com/2012/12/using-apply-sapply-lapply-in-r.html)
