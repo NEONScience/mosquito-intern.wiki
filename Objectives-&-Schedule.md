@@ -4,7 +4,7 @@ The 2017 NEON internship program is a full-time, 11-week program. Each intern wo
 This project will examine available NEON mosquito data to examine relationships between continental distributions of mosquitoes and abiotic variables (e.g., temperature, moisture). Additional pathogen data may be brought in to evaluate the effects of these shifts on pathogen dynamics. 
 ***
 ## Goals & Interests
-Pending discussion week of May 22
+* Studying Latitudinal Diversity Gradient using Mosquitoes
 
 ***
 ## Schedule (May 22 - August 4, 2017)
