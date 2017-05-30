@@ -7,8 +7,8 @@ Topic: Latitudinal Gradient (Richness, Abundance)
 * Elevator pitch: strictly theoretical, human health, ecological changes
 
 ### Code hints
-* `substr`(trap$collectDate, 1, 4)
-* `plyr::ddply`(trap,~site+year, summarize, mean_richness = mean(richness))
+* `substr(trap$collectDate, 1, 4)`
+* `plyr::ddply(trap,~site+year, summarize, mean_richness = mean(richness))`
 * use `merge(first_df, second_df, first_df_column, second_df_column)` to join data across data frames (dplyr also has join functions e.g. `dplyr::left_join()`)
     * You will use joins frequently when working with data, here are some brief references: 
         * http://www.sql-join.com/sql-join-types/
