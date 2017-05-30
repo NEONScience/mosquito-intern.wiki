@@ -5,3 +5,7 @@ Topic: Latitudinal Gradient (Richness, Abundance)
 - [ ] Reading literature 
 - [ ] Exploratory data analysis 
 - [ ] Working Project Title Due May 31
+
+Action items:
+
+- [ ] Katie will add additional references about the phenomena to the [readings](https://github.com/NEONScience/mosquito-intern/wiki/Readings-&-Resources) folder/page
