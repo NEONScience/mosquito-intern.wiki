@@ -18,6 +18,7 @@ This project will examine available NEON mosquito data to examine relationships 
 ### Week 2: Lit Review & Exploratory data analysis
 - [ ] Reading literature 
 - [ ] Exploratory data analysis 
+- [ ] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-2:-Notes-&-Ideas)
 
 *Suggestions*
 - [x] Latitudinal Gradient (Richness, Abundance)
