@@ -20,12 +20,13 @@ This project will examine available NEON mosquito data to examine relationships 
 - [ ] Exploratory data analysis 
 - [x] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-2:-Notes-&-Ideas)
 
+#### Key Date May 31: Working Project Title Due
 *Suggestions*
 - [x] Latitudinal Gradient (Richness, Abundance)
 - [ ] Diversity/Abundance vs. Abiotic variables
 - [ ] Variation of vector species with large/small ranges
 
-#### Key Date May 31: Working Project Title Due
+
 
 ### Week 3: Data Analysis Cont'd
 
