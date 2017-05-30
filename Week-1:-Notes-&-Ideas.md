@@ -3,8 +3,8 @@
 
 Charlotte items:
 
-- [ ] By May 30, plot of abundance and/or diversity by latitude
-- [ ] Read [articles](https://github.com/NEONScience/mosquito-intern/wiki/Readings-&-Resources) on lat. richness gradient
+- [x] By May 30, plot of abundance and/or diversity by latitude
+- [x] Read [articles](https://github.com/NEONScience/mosquito-intern/wiki/Readings-&-Resources) on lat. richness gradient
 
 Action items:
 
