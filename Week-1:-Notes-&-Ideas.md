@@ -8,6 +8,6 @@ Charlotte items:
 
 Action items:
 
-- [ ] Katie will add more references about the phenomena to the [readings](https://github.com/NEONScience/mosquito-intern/wiki/Readings-&-Resources) folder
+- [x] Katie will add references about the phenomena to the [readings](https://github.com/NEONScience/mosquito-intern/wiki/Readings-&-Resources) folder
 - [x] Katie will add notes about coding style guide & best practices.
-- [ ] Ask IT about VPN access for Charlotte
+- [x] Ask IT about VPN access for Charlotte
