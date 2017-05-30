@@ -13,6 +13,7 @@ Topic: Latitudinal Gradient (Richness, Abundance)
     * You will use joins frequently when working with data, here are some brief references: 
         * http://www.sql-join.com/sql-join-types/
         * https://cran.r-project.org/web/packages/dplyr/vignettes/two-table.html
+        * Why using joins, rather than loops, can be more efficient: https://stackoverflow.com/questions/7208755/which-is-more-efficient-a-sql-join-or-nested-php-loop
 * Merge data across columns per row by creating a 'composite column' (to get lat/long values in one column): `latlong$new_lat <- ifelse(latlong$pdaLat=="", latlong$pdaLat, latlong$latitude)`
 
 ### Goals for the week
