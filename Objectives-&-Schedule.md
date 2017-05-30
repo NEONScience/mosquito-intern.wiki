@@ -12,13 +12,13 @@ This project will examine available NEON mosquito data to examine relationships 
 - [x] Set up working environment & data access ([includes git setup](https://github.com/NEONScience/mosquito-intern/wiki/Helpful-Git-Tricks))
 - [x] Set up weekly mentor meetings
 - [x] Discuss [goals & interests](https://github.com/NEONScience/mosquito-intern/wiki/Week-1:-Notes-&-Ideas)
-- [ ] Begin reading (lit review) & brainstorming
-- [ ] Begin exploratory data analysis (stretch goal)
+- [x] Begin reading (lit review) & brainstorming
+- [x] Begin exploratory data analysis (stretch goal)
 
 ### Week 2: Lit Review & Exploratory data analysis
 - [ ] Reading literature 
 - [ ] Exploratory data analysis 
-- [ ] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-2:-Notes-&-Ideas)
+- [x] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-2:-Notes-&-Ideas)
 
 *Suggestions*
 - [x] Latitudinal Gradient (Richness, Abundance)
