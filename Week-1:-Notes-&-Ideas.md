@@ -1,5 +1,11 @@
 # Discussion of Goals & Interests for the internship project
-- Latitudinal Gradient (Richness, Abundance)
+*Project Suggestions*
+
+* Latitudinal Gradient (Richness, Abundance)
+* Diversity/Abundance vs. Abiotic variables
+* Variation of vector species with large/small ranges
+
+Decision: Latitudinal Gradient (Richness, Abundance)
 
 Charlotte items:
 
