@@ -25,5 +25,5 @@ Topic: Latitudinal Gradient (Richness, Abundance)
 Action items:
 - [ ] Katie will add additional references about the phenomena to the [readings](https://github.com/NEONScience/mosquito-intern/wiki/Readings-&-Resources) folder/page
 - [x] Loan Charlotte a copy of Darsie & Ward
-- [ ] Get Charlotte TEMP/PRCP data for Week 3
+- [x] Get Charlotte TEMP/PRCP data for Week 3
 - [ ] Get taxonTable with Ranges for Charlotte
