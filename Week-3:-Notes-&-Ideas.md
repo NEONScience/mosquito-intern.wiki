@@ -2,8 +2,7 @@
 Discussion:
 
 * time offset
-* 2012 data are prototype
-* 2013 & 2015 are very sparse
+* 2012 data are prototype, 2013 & 2015 are very sparse
 * overrepresentation of females in the dataset
 * A. albopictus & A. aegypti
 
