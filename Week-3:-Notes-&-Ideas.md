@@ -21,6 +21,7 @@ Foci:
 
 Katie Action items:
 - [x] Lend Charlotte Gottelli Ecological Stats Book
+- [ ] Katie will add additional references about the phenomena to the [readings](https://github.com/NEONScience/mosquito-intern/wiki/Readings-&-Resources) folder/page
 - [ ] A. aegypti life history papers
 - [ ] predictive models & suggestions
 - [ ] NEON Domain map
