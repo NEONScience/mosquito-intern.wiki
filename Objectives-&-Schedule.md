@@ -30,6 +30,7 @@ This project will examine available NEON mosquito data to examine relationships 
 1. What is the unit of replication (site? plot? collection?)
 1. Model parameters: year, [location], temp/prcp
 1. 1:1 observed vs. prediction [train, test sets]
+1. [Template](http://neonscience.github.io/NEON-Lesson-Building-Data-Skills/example-post) for NEON data skills lesson
 
 #### Key Date 
 - [ ] Lit Review & Workplan Due June 7
