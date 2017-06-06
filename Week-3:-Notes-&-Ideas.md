@@ -25,7 +25,7 @@ Katie Action items:
 - [ ] A. aegypti life history papers
 - [ ] predictive models & suggestions
 - [ ] NEON Domain map
-- [ ] Email Megan about getting the tutorial example
+- [x] Email Megan about getting the tutorial example
 
 Cody Action item:
 - [x] descriptive vs. predictive models
