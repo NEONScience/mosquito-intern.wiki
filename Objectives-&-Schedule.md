@@ -16,8 +16,8 @@ This project will examine available NEON mosquito data to examine relationships 
 - [x] Begin exploratory data analysis (stretch goal)
 
 ### Week 2: Lit Review & Exploratory data analysis
-- [ ] Reading literature 
-- [ ] Exploratory data analysis 
+- [x] Reading literature 
+- [x] Exploratory data analysis 
 - [x] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-2:-Notes-&-Ideas)
 
 * Working Project Title: 'Latitudinal Gradients in Mosquito Species Richness: Contributing Factors and Changes Over Time'
@@ -25,13 +25,14 @@ This project will examine available NEON mosquito data to examine relationships 
 ### Week 3: Data Analysis Cont'd
 - [ ] Reading literature (Gotelli + Cody's modelling pdf)
 - [ ] Predictive modeling (using discussed parameters)
+- [ ] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-3:-Notes-&-Ideas)
 
 1. What is the unit of replication (site? plot? collection?)
 1. Model parameters: year, [location], temp/prcp
 1. 1:1 observed vs. prediction [train, test sets]
 
-#### Key Date June 7
-- [ ] Lit Review & Workplan Due
+#### Key Date 
+- [ ] Lit Review & Workplan Due June 7
 
 ### Week 4 - 11: TBD following initial conversations
 
