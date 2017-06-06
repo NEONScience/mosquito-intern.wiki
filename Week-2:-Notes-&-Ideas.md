@@ -23,7 +23,6 @@ Topic: Latitudinal Gradient (Richness, Abundance)
 - [x] Working Project Title Due May 31 (Latitudinal Gradients in Mosquito Species Richness: Contributing Factors and Changes Over Time)
 
 Action items:
-- [ ] Katie will add additional references about the phenomena to the [readings](https://github.com/NEONScience/mosquito-intern/wiki/Readings-&-Resources) folder/page
 - [x] Loan Charlotte a copy of Darsie & Ward
 - [x] Get Charlotte TEMP/PRCP data for Week 3
 - [x] Get taxonTable with Ranges for Charlotte
