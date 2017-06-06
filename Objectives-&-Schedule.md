@@ -23,6 +23,12 @@ This project will examine available NEON mosquito data to examine relationships 
 * Working Project Title: 'Latitudinal Gradients in Mosquito Species Richness: Contributing Factors and Changes Over Time'
 
 ### Week 3: Data Analysis Cont'd
+- [ ] Reading literature (Gotelli + Cody's modelling pdf)
+- [ ] Predictive modeling (using discussed parameters)
+
+1. What is the unit of replication (site? plot? collection?)
+1. Model parameters: year, [location], temp/prcp
+1. 1:1 observed vs. prediction [train, test sets]
 
 #### Key Date June 7
 - [ ] Lit Review & Workplan Due
