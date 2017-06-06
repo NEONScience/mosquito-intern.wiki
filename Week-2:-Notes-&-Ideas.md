@@ -18,8 +18,8 @@ Topic: Latitudinal Gradient (Richness, Abundance)
 * Merge data across columns per row by creating a 'composite column' (to get lat/long values in one column): `latlong$new_lat <- ifelse(latlong$pdaLat=="", latlong$pdaLat, latlong$latitude)`
 
 ### Goals for the week
-- [ ] Reading literature 
-- [ ] Exploratory data analysis (lm linear regression; )
+- [x] Reading literature 
+- [x] Exploratory data analysis (lm linear regression; )
 - [x] Working Project Title Due May 31 (Latitudinal Gradients in Mosquito Species Richness: Contributing Factors and Changes Over Time)
 
 Action items:
