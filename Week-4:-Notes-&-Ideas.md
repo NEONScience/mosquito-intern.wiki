@@ -1,11 +1,20 @@
 # Week 4: Lit Review & Exploratory data analysis
 Discussion:
+* tutorial as a series of vignittes
+
+1. richness vs. a gradient
+1. julian date of first occurrence vs. Latitude
+1. Abundance vs a gradient
+1. Mapping richness/occurrence/abundance over a continental map of NEON domains
+1. same as above but through time.
+
 
 #### Key Date June 14
 - [ ] Methods Draft Due
 
 ### Goals for the week
+- [ ] set-up checkin on Friday (discuss template)
+- [ ] work on your methods outline
 
 Katie Action items:
-
-Cody Action item:
+- [ ] Add map code to R
