@@ -3,7 +3,7 @@ There is a lot of interesting material to draw on to help inspire the direction 
 ## Peer-reviewed publications
 There are some peer-reviewed publications in the [mosquito-intern/readings](https://github.com/NEONScience/mosquito-intern/tree/master/readings) folder.
 ### Aedes aegypti (Life history)
-[Carrington et al 2013](http://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0058824&type=printable) - effect of temperature on A. aegypti
+* [Carrington et al 2013](http://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0058824&type=printable) - effect of temperature on A. aegypti
 
 ### Disease References
 * [Campbell et al 2015](http://rstb.royalsocietypublishing.org/content/370/1665/20140135) - Climate change influences on global distributions of dengue and chikungunya virus vectors
