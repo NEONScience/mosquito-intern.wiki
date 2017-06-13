@@ -2,8 +2,12 @@ There is a lot of interesting material to draw on to help inspire the direction 
 
 ## Peer-reviewed publications
 There are some peer-reviewed publications in the [mosquito-intern/readings](https://github.com/NEONScience/mosquito-intern/tree/master/readings) folder.
+### Aedes aegypti (Life history)
+[Carrington et al 2013](http://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0058824&type=printable)
+
 ### Disease References
 * [Campbell et al 2015](http://rstb.royalsocietypublishing.org/content/370/1665/20140135) - Climate change influences on global distributions of dengue and chikungunya virus vectors
+
 ### Global Latitudinal Diversity Gradient
 * [Gaston 2007 in Current Biology](http://ac.els-cdn.com/S0960982207013851/1-s2.0-S0960982207013851-main.pdf?_tid=bac7b972-3fd8-11e7-890c-00000aacb362&acdnat=1495558753_a58c5d4e1800c717a561e41de4733210) Latitudinal Gradient - General discussion 
 * [Mora et al 2013](http://www.soc.hawaii.edu/mora/Publications/Mora%20013.pdf) Latitudinal Gradient in Fish - effects on large vs small range species
