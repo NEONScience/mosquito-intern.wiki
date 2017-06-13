@@ -8,6 +8,13 @@ Discussion:
 1. Mapping richness/occurrence/abundance over a continental map of NEON domains
 1. same as above but through time.
 
+Good journals:
+1. Science & Nature
+1. PNAS
+1. Trends in Ecology & Evolution
+1. PLOS
+1. Ecology
+1. Ecology Letters
 
 #### Key Date June 14
 - [ ] Methods Draft Due
