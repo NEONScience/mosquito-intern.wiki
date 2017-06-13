@@ -17,16 +17,15 @@ Foci:
 
 ### Goals for the week
 - [x] Reading literature (Gotelli + Cody's modelling pdf)
-- [ ] Predictive modeling (using discussed parameters)
+- [x] Predictive modeling (using discussed parameters)
 
 Katie Action items:
 - [x] Lend Charlotte Gottelli Ecological Stats Book
-- [ ] Katie will add additional references about the phenomena to the [readings](https://github.com/NEONScience/mosquito-intern/wiki/Readings-&-Resources) folder/page
-- [ ] A. aegypti life history papers
-- [ ] predictive models & suggestions
-- [ ] NEON Domain map
+- [x] Katie will add additional references about the phenomena to the [readings](https://github.com/NEONScience/mosquito-intern/wiki/Readings-&-Resources) folder/page
+- [X] A. aegypti life history papers
+- [x] NEON Domain map
 - [x] Email Megan about getting the tutorial example
 
 Cody Action item:
 - [x] descriptive vs. predictive models
-- [ ] Random Forest
+- [x] Random Forest
