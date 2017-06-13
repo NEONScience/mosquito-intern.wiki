@@ -12,11 +12,11 @@ Foci:
 1. Model parameters: year, [location], temp/prcp
 1. 1:1 observed vs. prediction [train, test sets]
 #### Key Date June 7
-- [ ] Lit Review & Workplan Due
+- [x] Lit Review & Workplan Due
 
 
 ### Goals for the week
-- [ ] Reading literature (Gotelli + Cody's modelling pdf)
+- [x] Reading literature (Gotelli + Cody's modelling pdf)
 - [ ] Predictive modeling (using discussed parameters)
 
 Katie Action items:
