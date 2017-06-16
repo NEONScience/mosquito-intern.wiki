@@ -23,22 +23,27 @@ This project will examine available NEON mosquito data to examine relationships 
 * Working Project Title: 'Latitudinal Gradients in Mosquito Species Richness: Contributing Factors and Changes Over Time'
 
 ### Week 3: Data Analysis Cont'd
-- [ ] Reading literature (Gotelli + Cody's modelling pdf)
-- [ ] Predictive modeling (using discussed parameters)
-- [ ] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-3:-Notes-&-Ideas)
+- [x] Reading literature (Gotelli + Cody's modelling pdf)
+- [x] Predictive modeling (using discussed parameters)
+- [x] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-3:-Notes-&-Ideas)
+- [x] Lit Review & Workplan Due June 7
 
 1. What is the unit of replication (site? plot? collection?)
 1. Model parameters: year, [location], temp/prcp
 1. 1:1 observed vs. prediction [train, test sets]
 1. [Template](http://neonscience.github.io/NEON-Lesson-Building-Data-Skills/example-post) for NEON data skills lesson
 
-#### Key Date 
-- [ ] Lit Review & Workplan Due June 7
+### Week 4: Data Analysis Cont'd & Creating Data Analysis Vignettes
 
-### Week 4 - 11: TBD following initial conversations
+* tutorial as a series of vignittes
+* discuss good ecological journals
 
-#### Key Date June 14
-- [ ] Methods Draft Due
+- [x] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-4:-Notes-&-Ideas)
+- [ ] Methods Draft Due (Date June 14)
+- [ ] Port over work to date into tutorial template
+
+### Week 5 - 11: TBD following initial conversations
+
 #### Key Date June 21
 - [ ] Introduction Draft Due
 #### Key Date July 12
