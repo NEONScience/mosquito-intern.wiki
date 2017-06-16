@@ -20,7 +20,7 @@ Good journals:
 - [ ] Methods Draft Due
 
 ### Goals for the week
-- [ ] set-up checkin on Friday (discuss template)
+- [x] set-up checkin on Friday (discuss template)
 - [ ] work on your methods outline
 
 Katie Action items:
