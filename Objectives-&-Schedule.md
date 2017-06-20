@@ -51,7 +51,7 @@ This project will examine available NEON mosquito data to examine relationships 
 #### Key Date July 26
 - [ ] Final Figures (esp. for poster) Due
 - [ ] Draft Project Due
-#### Key Date TBD
+#### Key Date July 10
 - [ ] Oral Presentations
 #### Key Date July 31
 - [ ] Poster due for Printing
