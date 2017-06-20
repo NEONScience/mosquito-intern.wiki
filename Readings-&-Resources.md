@@ -21,3 +21,4 @@ There are some peer-reviewed publications in the [mosquito-intern/readings](http
 * [Google Style Guide for R](https://google.github.io/styleguide/Rguide.xml)
 * [Apply Functions in R](http://petewerner.blogspot.com/2012/12/using-apply-sapply-lapply-in-r.html)
 * [Template](http://neonscience.github.io/NEON-Lesson-Building-Data-Skills/example-post) for NEON data skills lesson
+* [Data Wrangling using tidyR](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
