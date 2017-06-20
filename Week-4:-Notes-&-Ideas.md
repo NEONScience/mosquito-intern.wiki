@@ -17,11 +17,11 @@ Good journals:
 1. Ecology Letters
 
 #### Key Date June 14
-- [ ] Methods Draft Due
+- [x] Methods Draft Due
 
 ### Goals for the week
 - [x] set-up checkin on Friday (discuss template)
-- [ ] work on your methods outline
+- [x] work on your methods outline
 
 Katie Action items:
-- [ ] Add map code to R
+- [x] Add map code to R
