@@ -4,6 +4,7 @@ Discussion:
 
 ### Goals for the week
 - [ ] begin fleshing out powerpoint presentation for project, check in about it on tuesday
+- [ ] knit code in either a pdf & html
 - [ ] Introduction Draft Due (June 21)
 
 ### Coding Resources
