@@ -7,13 +7,14 @@ Diversity vs. Latitude
 * filter out any taxa that are not species or subspecies (look at scientificName & taxonRank in the mosquito_taxonomy file)
 
 Julian Date
-* scatter plot (2014,2016) latitude vs. julian date of first occurrence
+* scatter plot of latitude vs. julian date of first occurrence
 * map julian dates with colors on the map. 
 
 Challenge items:
 * adding in precip
 * site-level mapping
 * adding a GLM approach
+* add julian date per year (2014,2016) 
 
 Charlotte goals:
 - [ ] Reschedule this checkin for a day other than July 4
