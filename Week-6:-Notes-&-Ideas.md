@@ -5,6 +5,7 @@ Diversity vs. Latitude
 * remove data that don't have spatial info
 * remove num_species from prcp vs lat & tmax vs lat
 * filter out any taxa that are not species or subspecies (look at scientificName & taxonRank in the mosquito_taxonomy file)
+* start with a simple relationship + add variables
 
 Julian Date
 * scatter plot of latitude vs. julian date of first occurrence
