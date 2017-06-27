@@ -1,5 +1,6 @@
 ## Week 6: Notes & Ideas
 Suggestions:
+
 Diversity vs. Latitude
 * remove data that don't have spatial info
 * remove num_species from prcp vs lat & tmax vs lat
