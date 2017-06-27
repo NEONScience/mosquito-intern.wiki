@@ -22,6 +22,8 @@ Charlotte goals:
 - [ ] Reschedule this checkin for a day other than July 4
 - [ ] Tighten up the figures for the two vignettes
 - [ ] Descriptions of the rationale of why you made each figure
+- [ ] Work on powerpoint for oral presentation (July 10)
+- [ ] Work on Conference Abstract (July 12)
 * project helps people engage with the data
 
 Katie action items:
