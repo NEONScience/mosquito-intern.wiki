@@ -39,13 +39,13 @@ This project will examine available NEON mosquito data to examine relationships 
 * discuss good ecological journals
 
 - [x] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-4:-Notes-&-Ideas)
-- [ ] Methods Draft Due (Date June 14)
-- [ ] Port over work to date into tutorial template
+- [x] Methods Draft Due (Date June 14)
+- [x] Port over work to date into tutorial template
 
 ### Week 5 - 11: TBD following initial conversations
 
 #### Key Date June 21
-- [ ] Introduction Draft Due
+- [x] Introduction Draft Due
 #### Key Date July 12
 - [ ] Conference Abstract Due
 #### Key Date July 26
