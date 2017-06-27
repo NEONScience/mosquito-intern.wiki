@@ -35,24 +35,34 @@ This project will examine available NEON mosquito data to examine relationships 
 
 ### Week 4: Data Analysis Cont'd & Creating Data Analysis Vignettes
 
-* tutorial as a series of vignittes
+* tutorial as a series of vignettes
 * discuss good ecological journals
 
 - [x] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-4:-Notes-&-Ideas)
 - [x] Methods Draft Due (Date June 14)
 - [x] Port over work to date into tutorial template
 
-### Week 5 - 11: TBD following initial conversations
+# Week 5: Data analysis
 
-#### Key Date June 21
-- [x] Introduction Draft Due
-#### Key Date July 12
-- [ ] Conference Abstract Due
+* work on visualizations 
+
+- [x] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-5:-Notes-&-Ideas)
+- [x] Introduction Draft Due (June 21)
+
+# Week 6: Data analysis
+
+* work on visualizations 
+
+- [x] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-6:-Notes-&-Ideas)
+- [ ] Oral Presentation Due (July 10)
+- [ ] Conference Abstract Due (July 12)
+
+### Week 7 - 11: TBD 
+
+### Key Dates
 #### Key Date July 26
 - [ ] Final Figures (esp. for poster) Due
 - [ ] Draft Project Due
-#### Key Date July 10
-- [ ] Oral Presentations
 #### Key Date July 31
 - [ ] Poster due for Printing
 #### Key Date Aug 3
