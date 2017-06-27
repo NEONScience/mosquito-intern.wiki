@@ -27,4 +27,4 @@ Charlotte goals:
 * project helps people engage with the data
 
 Katie action items:
-- [ ] help Charlotte add colors to map per domain boundary
+- [x] help Charlotte add colors to map per domain boundary
