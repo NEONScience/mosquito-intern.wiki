@@ -10,6 +10,7 @@ Diversity vs. Latitude
 Julian Date
 * scatter plot of latitude vs. julian date of first occurrence
 * map julian dates with colors on the map. 
+* may need a blurb about how you work with s4 data types
 
 Challenge items:
 * adding in precip
