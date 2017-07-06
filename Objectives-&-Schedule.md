@@ -54,10 +54,14 @@ This project will examine available NEON mosquito data to examine relationships 
 * work on visualizations 
 
 - [x] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-6:-Notes-&-Ideas)
-- [ ] Oral Presentation Due (July 10)
+- [x] Oral Presentation Due (July 10)
 - [ ] Conference Abstract Due (July 12)
 
-### Week 7 - 11: TBD 
+# Week 7: Get Oral presentation ready
+- [x] Discuss [presentation progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-7:-Notes-&-Ideas)
+
+
+### Week 8 - 11: TBD 
 
 ### Key Dates
 #### Key Date July 26
