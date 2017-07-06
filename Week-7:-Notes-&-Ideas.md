@@ -4,4 +4,4 @@
 
 # Katie Action items:
 
-- [ ] Add ncldClass to latlon option of get_NEON_locations
+- [x] Add ncldClass to latlon option of get_NEON_locations
