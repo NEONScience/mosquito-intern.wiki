@@ -42,14 +42,14 @@ This project will examine available NEON mosquito data to examine relationships 
 - [x] Methods Draft Due (Date June 14)
 - [x] Port over work to date into tutorial template
 
-# Week 5: Data analysis
+### Week 5: Data analysis
 
 * work on visualizations 
 
 - [x] Discuss [goals & progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-5:-Notes-&-Ideas)
 - [x] Introduction Draft Due (June 21)
 
-# Week 6: Data analysis
+### Week 6: Data analysis
 
 * work on visualizations 
 
@@ -57,7 +57,7 @@ This project will examine available NEON mosquito data to examine relationships 
 - [x] Oral Presentation Due (July 10)
 - [ ] Conference Abstract Due (July 12)
 
-# Week 7: Get Oral presentation ready
+### Week 7: Get Oral presentation ready
 - [x] Discuss [presentation progress](https://github.com/NEONScience/mosquito-intern/wiki/Week-7:-Notes-&-Ideas)
 
 
