@@ -19,11 +19,11 @@ Challenge items:
 * add julian date per year (2014,2016) 
 
 Charlotte goals:
-- [ ] Reschedule this checkin for a day other than July 4
-- [ ] Tighten up the figures for the two vignettes
-- [ ] Descriptions of the rationale of why you made each figure
-- [ ] Work on powerpoint for oral presentation (July 10)
-- [ ] Work on Conference Abstract (July 12)
+- [x] Reschedule this checkin for a day other than July 4
+- [x] Tighten up the figures for the two vignettes
+- [x] Descriptions of the rationale of why you made each figure
+- [x] Work on powerpoint for oral presentation (July 10)
+- [ ] Work on Conference Abstract (July 12) [soon!]
 * project helps people engage with the data
 
 Katie action items:
