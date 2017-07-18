@@ -4,3 +4,9 @@
 * For the id$HoursElapsed <- ifelse() chunk of code, try to break down the steps into individual lines to better help the reader understand what you are doing
 * Avoid numeric indexing of columns whenever possible, as the dimensions of a data.frame can change over time (e.g. do `id$collectDate` vs `id[3]`)
 * Check out Literate Programming as an inspiration for writing the tutorial: https://en.wikipedia.org/wiki/Literate_programming
+
+### Notes
+
+* Focus on text/code that moves from wrangling mosquito data > calculating richness > plotting richness > mapping richness
+* Text on using the NEON API, RNOAA, and other ancillary functions are not part of the "core" tutorial (i.e. "how to work with NEON mosquito data", not "how to use all of these other functions")
+* You can add "extensions" about NEON API and RNOAA in the last week if there's time
