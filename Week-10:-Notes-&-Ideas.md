@@ -10,5 +10,9 @@
 ### Challenge item
 * reduce NLCD class to: wetland vs. non-wetland; forested vs. open canopy
 
+### Charlotte Action items:
+* Finish vignittes
+* Finish poster
+
 ### Katie Action item
 - [ ] send Charlotte code to pull data from the portal
