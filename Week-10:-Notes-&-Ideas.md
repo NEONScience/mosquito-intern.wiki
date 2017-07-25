@@ -1,0 +1,10 @@
+# Week 10: Notes & Ideas
+
+### Figure updates
+* lag 2 wk TMAX vs. site-level species richness by collection date
+* length(unique(species-richness)) per site within a year vs. latitude
+* update axis title for CTAvgTempAbund2016.png; look at abundance on site-date level vs sample-date level
+* CT native status map, plot 'locations detected' & 'locations not detected'
+
+### Challenge item
+* reduce NLCD class to: wetland vs. non-wetland; forested vs. open canopy
