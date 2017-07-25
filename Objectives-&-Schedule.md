@@ -62,7 +62,7 @@ This project will examine available NEON mosquito data to examine relationships 
 
 ### Week 8: Present Oral Presentation
 
-### Week 9 - 11: TBD 
+### Week 9 - 11: Wrap Up
 
 ### Key Dates
 #### Key Date July 26
