@@ -1,0 +1,2 @@
+- Create a 'to fix' list of items that need repair before tutorial can go live
+- Integrate API sourced data into the initial intro/data gathering code
