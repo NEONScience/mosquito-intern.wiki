@@ -22,4 +22,16 @@
 - Line 219: Insert link for id metadata
 - Line 560?: Code that allows users to download script and data
 
+### Document Name: NEON_Mosquito_Data_Species_Richness  ###
+- Line 10: image needs to be updated 
+- Line 14: Permalink needs to be updated
+- Line 15: code1 line needs to be updated (I don't know what this is)
+- Line 16: code2 line needs to be updated (I also don't know what this is)
+- Line 47-48: Link needs to be embedded to go back to part one tutorial
 
+### Document Name: NEON_Mosquito_Data_Culex_tarsalis ###
+- Line 10: image needs to be updated 
+- Line 14: Permalink needs to be updated
+- Line 15: code1 line needs to be updated (I don't know what this is)
+- Line 16: code2 line needs to be updated (I also don't know what this is)
+- Line 46-47: Link needs to be embedded to go back to part one tutorial
