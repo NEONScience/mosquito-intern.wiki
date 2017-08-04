@@ -35,3 +35,4 @@
 - Line 15: code1 line needs to be updated (I don't know what this is)
 - Line 16: code2 line needs to be updated (I also don't know what this is)
 - Line 46-47: Link needs to be embedded to go back to part one tutorial
+- Line 430: Ideally include some sort of image detailing the established range of Culex tarsalis
