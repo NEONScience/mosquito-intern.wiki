@@ -17,9 +17,9 @@
 - Line 63-68: Download the Data section needs to be resolved. Still unclear where non-data portal data will be available
 - Line 88-95: Link to information about Mosquito sampling protocol needed
 - Line 151: Link to information about Mosquito sampling protocol needed
-- Line 229: Link needed for sampling protocol
-- Line 234: Insert link for trap metadata
-- Line 268: Insert link for sort metadata
+- Line 156: Insert link for trap metadata 
+- Line 193: Insert link for sort metadata
+- Line 219: Insert link for id metadata
 - Line 560?: Code that allows users to download script and data
 
 
